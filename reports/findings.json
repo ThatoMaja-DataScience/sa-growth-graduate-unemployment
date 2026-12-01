@@ -1,0 +1,67 @@
+{
+  "graduate_series_span": "2000-2024",
+  "graduate_unemployment_first": 5.9,
+  "graduate_unemployment_last": 12.8,
+  "graduate_unemployment_min": {
+    "year": 2007,
+    "value": 3.4
+  },
+  "graduate_unemployment_max": {
+    "year": 2021,
+    "value": 14.8
+  },
+  "avg_gdp_growth_same_window": 2.22,
+  "graduate_trend_pp_per_year": 0.404,
+  "okun_same_year": {
+    "x": "gdp_growth_pct",
+    "y": "graduate_unemployment_change_pp",
+    "n": 22,
+    "slope": -0.04663648368356127,
+    "intercept": 0.37278593953374817,
+    "r": -0.11244088620745189,
+    "r_squared": 0.012642952891117146,
+    "p_value": 0.6183471401490672
+  },
+  "okun_lagged_one_year": {
+    "x": "gdp_growth_prev_year_pct",
+    "y": "graduate_unemployment_change_pp",
+    "n": 22,
+    "slope": -0.18636454088125123,
+    "intercept": 0.6931948018272963,
+    "r": -0.45007266879198277,
+    "r_squared": 0.20256540719353783,
+    "p_value": 0.0355718991511066
+  },
+  "okun_same_year_ex_covid": {
+    "x": "gdp_growth_pct",
+    "y": "graduate_unemployment_change_pp",
+    "n": 20,
+    "slope": -0.10952073604127426,
+    "intercept": 0.36640599047620825,
+    "r": -0.22144912627346858,
+    "r_squared": 0.04903971552728263,
+    "p_value": 0.348087813762357
+  },
+  "okun_lagged_ex_covid": {
+    "x": "gdp_growth_prev_year_pct",
+    "y": "graduate_unemployment_change_pp",
+    "n": 20,
+    "slope": -0.024201832984672787,
+    "intercept": 0.17174309388487274,
+    "r": -0.04820160569719526,
+    "r_squared": 0.002323394791787887,
+    "p_value": 0.8400725277813966
+  },
+  "levels_correlation": {
+    "x": "gdp_growth_pct",
+    "y": "graduate_unemployment_pct",
+    "n": 24,
+    "slope": -0.6677382042955309,
+    "intercept": 9.642289988572397,
+    "r": -0.5011626876745641,
+    "r_squared": 0.2511640395171926,
+    "p_value": 0.012605024921002298
+  },
+  "degree_protection_gap_first": 27.3,
+  "degree_protection_gap_last": 26.5
+}

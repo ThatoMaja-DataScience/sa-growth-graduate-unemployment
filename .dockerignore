@@ -1,0 +1,6 @@
+data/warehouse.duckdb
+data/raw
+dbt/target
+dbt/logs
+.git
+__pycache__

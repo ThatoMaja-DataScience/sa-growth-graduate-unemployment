@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: bronze
+    schema: bronze
+    tables:
+      - name: worldbank_indicators
+        description: Raw World Bank WDI observations for South Africa (one row per indicator-year).
+      - name: qlfs_quarterly
+        description: Stats SA QLFS quarterly official and graduate unemployment rates.

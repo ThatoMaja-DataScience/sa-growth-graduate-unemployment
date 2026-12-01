@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: stg_worldbank_indicators
+    description: Typed and deduplicated World Bank observations.
+    columns:
+      - name: metric
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [gdp_growth, unemp_advanced_edu, unemp_intermediate_edu, unemp_basic_edu, unemp_total, unemp_youth_15_24]
+      - name: year
+        tests: [not_null]
+      - name: value
+        tests: [not_null]
+
+  - name: stg_qlfs_quarterly
+    columns:
+      - name: period
+        tests: [unique, not_null]
+      - name: official_unemployment_rate
+        tests: [not_null]
+
+  - name: fct_annual_growth_vs_graduate_unemployment
+    description: One row per year — GDP growth joined to unemployment by education level.
+    columns:
+      - name: year
+        tests: [unique, not_null]
+      - name: gdp_growth_pct
+        tests: [not_null]
+
+  - name: fct_quarterly_labour_market
+    columns:
+      - name: period
+        tests: [unique, not_null]
+
+  - name: agg_era_summary
+    columns:
+      - name: era
+        tests: [unique, not_null]
