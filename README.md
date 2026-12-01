@@ -110,7 +110,7 @@ are a curated seed; three quarters without a confirmed graduate figure are kept 
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/sa-growth-graduate-unemployment.git
+git clone https://github.com/ThatoMaja-DataScience/sa-growth-graduate-unemployment.git
 cd sa-growth-graduate-unemployment
 python -m venv .venv && source .venv/bin/activate
 make install
