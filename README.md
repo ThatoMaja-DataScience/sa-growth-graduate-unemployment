@@ -1,4 +1,4 @@
-# 🇿🇦 Economic Growth vs Graduate Unemployment in South Africa
+# Economic Growth vs Graduate Unemployment in South Africa
 
 An end-to-end **ELT data engineering pipeline** that ingests official macro and labour-market statistics,
 validates them, models them in a **DuckDB** warehouse with **dbt** (bronze → silver → gold), tests every
